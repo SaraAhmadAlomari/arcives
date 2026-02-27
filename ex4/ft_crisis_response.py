@@ -25,7 +25,9 @@ def crisis_response() -> None:
         print("ROUTINE ACCESS: Attempting access to standard_archive.txt")
         with open("standard_archive.txt", 'r') as vault:
             vault.read()
-            print("SUCCESS: Archive recovered - Knowledge preserved for humanity")
+            print(
+                "SUCCESS: Archive recovered - Knowledge preserved for humanity"
+                )
     except FileNotFoundError:
         print("RESPONSE: Standard archive missing!")
     except Exception as e:
